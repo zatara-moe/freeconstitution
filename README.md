@@ -1,5 +1,17 @@
 # freeconstitution.org
 
+**What it is:** The U.S. Constitution explained in plain English, one article and amendment at a time.
+
+**Who it's for:** Young adults, students and neurodivergent readers who find the original 1780s wording hard to follow. Free, with no ads, accounts or tracking.
+
+**Live:** [freeconstitution.org](https://freeconstitution.org)
+
+Built by [David Zatara](https://davidzatara.com).
+
+---
+
+*The notes below are for maintaining the project.*
+
 The U.S. Constitution in plain English, built for young adults and neurodivergent readers.
 Free, no ads, no accounts, no tracking. A Hope for Americans project.
 
