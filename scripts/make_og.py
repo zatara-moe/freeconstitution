@@ -51,8 +51,9 @@ def card(path, kicker, title, line, accent=NAVY):
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, 1200, 88], fill=NAVY)
     d.rounded_rectangle([48, 20, 96, 68], radius=10, fill="#f7f1e3")
-    d.text((60, 14), "f", font=F("serif", 44), fill="#1f1b16")
-    d.ellipse([84, 54, 92, 62], fill="#b85436")
+    # Dec 2026 logo: the pen nib that is also a speech bubble
+    mark = Image.open(Path(__file__).with_name("og-mark.png")).convert("RGBA")
+    im.paste(mark, (52, 24), mark)
     d.text((116, 26), "Free Constitution", font=F("bold", 34), fill=PAPER)
     d.rectangle([0, 88, 10, 560], fill=RED)
     d.text((64, 128), kicker.upper(), font=F("bold", 26), fill=GOLD)
