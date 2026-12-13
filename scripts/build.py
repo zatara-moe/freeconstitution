@@ -458,7 +458,7 @@ def footer_html():
     <p class="foot-updated">Last updated {fmt_date(TODAY)}</p>
     <div class="hfa">
       <p class="hfa-madein">Made with <span aria-hidden="true">&hearts;</span> in Flagstaff</p>
-      <p class="hfa-mark">A <a href="https://hopeforamericans.net">Hope for Americans</a> tool &middot; free to use, the way the web used to be</p>
+      <p class="hfa-mark"><a href="https://davidzatara.com/" rel="noopener" aria-label="Built by David Zatara" title="David Zatara" style="color:inherit;text-decoration:none;white-space:nowrap">Built by&nbsp;<span aria-hidden="true" style="display:inline-block;width:8.1em;height:1.4em;margin:-.3em 0 -.35em .15em;vertical-align:middle;background:currentColor;forced-color-adjust:none;-webkit-mask:url(/static/david-zatara-signature.svg) center/contain no-repeat;mask:url(/static/david-zatara-signature.svg) center/contain no-repeat"></span></a> &middot; free to use, the way the web used to be</p>
     </div>
   </div>
 </footer>"""
