@@ -1580,7 +1580,7 @@ def render_home(amendments, articles, situations, paths, all_ins, events):
            {"@type": "WebPage", "@id": f"{SITE_URL}/#webpage", "url": f"{SITE_URL}/", "name": "The U.S. Constitution in plain English",
             "isPartOf": {"@id": f"{SITE_URL}/#website"}, "about": {"@type": "Legislation", "name": "Constitution of the United States"},
             "dateModified": TODAY.isoformat()}, ORG]
-    write("/", page_shell("U.S. Constitution in Plain English | Know Your Rights",
+    write("/", page_shell("Free Constitution: The U.S. Constitution in Plain English",
                           "The U.S. Constitution and all 27 amendments explained in plain English, plus what to say if police stop you, at school, online, and at the polls. Free.",
                           body, "/", jsonld=jld, page_title="Home", body_class="is-home"))
 
