@@ -777,8 +777,10 @@ html[data-theme="dark"] .scene { margin-top: calc(var(--scene-h) * -.34); }
 @media (max-width: 47.99rem) { .site-footer { margin-bottom: -4.5rem; padding-bottom: 7.5rem; } }
 @media print { .scene, .site-footer::before { display: none; } }
 .hero-text, .hero .say-card, .hero .finder-q, .hero .finder { position: relative; z-index: 1; }
-.hero .scene + .finder-q { margin-top: .4rem; }
-@media (max-width: 59.99rem) { .hero .scene { --scene-h: clamp(200px, 33.34vw, 340px); flex: none; } }
+/* the street closes the hero, so the search and situation buttons stay on the first screen */
+.hero { padding-bottom: 0; }
+.hero .finder-more { position: relative; z-index: 1; margin-bottom: 0; }
+@media (max-width: 59.99rem) { .hero .scene { --scene-h: clamp(200px, 33.34vw, 340px); flex: none; order: 11; } }
 .site-footer { border-top: 0; padding-top: calc(var(--foot-h) - .5rem); color: #d5dce6; }
 .site-footer a, .site-footer a:hover { color: #fbf8f0; }
 .site-footer .foot-updated, .site-footer .foot-legal, .site-footer .hfa, .site-footer .hfa p { color: #d5dce6; }

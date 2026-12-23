@@ -1532,10 +1532,10 @@ def render_home(amendments, articles, situations, paths, all_ins, events):
     </div>
     {say_card}
   </div>
-  <div class="scene" aria-hidden="true"></div>
   <h2 class="finder-q" id="finder-q">What's going on?</h2>
   <div class="finder" aria-labelledby="finder-q">{finder}</div>
   <p class="finder-more"><a href="/situations/">All situation cards {icon("right")}</a></p>
+  <div class="scene" aria-hidden="true"></div>
 </section>
 </div>
 
