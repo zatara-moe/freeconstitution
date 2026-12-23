@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.7 — December 23, 2026: morning header, evening footer
+- Homepage hero shows a painted 1780s Philadelphia street at sunrise. Every footer shows the same street at dusk. Dark mode uses the dusk painting in both places. No flags, no eagles, and no art shared with the faith sites.
+- Pictures are in `static/img/`. They are hidden in print and focus mode. No words changed, so "Last updated" keeps its December 12 date.
+
 ## v2.6 — October 19, 2026
 - Removed "Free, no ads, no account" from the homepage, path descriptions, and share images. The About page still explains that nothing leaves your device.
 

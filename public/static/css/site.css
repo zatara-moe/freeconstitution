@@ -742,3 +742,45 @@ html[data-theme="dark"] { --edge: #6b7383; --lift: none; }
 .doc .sec-cards, .doc .mini-cards { grid-template-columns: 1fr; }
 @media (min-width: 48rem) { .doc .mini-cards { grid-template-columns: 1fr 1fr; } }
 .xc-text { max-width: 30ch; }
+
+/* ---- Morning header, evening footer ----
+   The same road at two times of day. The header scene has an empty sky that
+   fades into the page, so the heading above it sits on plain paper. In dark
+   mode the header uses the evening painting. The footer scene fades into the
+   solid footer color. "-phone" files are center crops for narrow screens. */
+html { overflow-x: clip; }
+.scene {
+  --scene-h: clamp(230px, 33.34vw, 560px);
+  --scene-img: url("/static/img/scene-morning.webp");
+  display: block; position: relative; z-index: 0; pointer-events: none;
+  height: var(--scene-h); margin: calc(var(--scene-h) * -0.44) calc(50% - 50vw) 0;
+  background: var(--scene-img) center bottom / cover no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom,transparent 0,#000 34%,#000 90%,transparent);
+  mask-image: linear-gradient(to bottom,transparent 0,#000 34%,#000 90%,transparent);
+}
+html[data-theme="dark"] .scene { --scene-img: url("/static/img/scene-evening.webp"); -webkit-mask-image: linear-gradient(to bottom,transparent 12%,#000 62%,#000 78%,transparent 96%); mask-image: linear-gradient(to bottom,transparent 12%,#000 62%,#000 78%,transparent 96%); }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .scene { --scene-img: url("/static/img/scene-evening.webp"); -webkit-mask-image: linear-gradient(to bottom,transparent 12%,#000 62%,#000 78%,transparent 96%); mask-image: linear-gradient(to bottom,transparent 12%,#000 62%,#000 78%,transparent 96%); } }
+.site-footer { --foot-h: clamp(230px, 26vw, 440px); --foot-img: url("/static/img/scene-evening.webp"); position: relative; background: #102741; }
+.site-footer::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: var(--foot-h);
+  background: var(--foot-img) center bottom / cover no-repeat; pointer-events: none;
+}
+@media (max-width: 430px) {
+  .scene { --scene-img: url("/static/img/scene-morning-phone.webp"); }
+  html[data-theme="dark"] .scene { --scene-img: url("/static/img/scene-evening-phone.webp"); }
+  @media (prefers-color-scheme: dark) { html:not([data-theme]) .scene { --scene-img: url("/static/img/scene-evening-phone.webp"); } }
+  .site-footer { --foot-h: 55vw; --foot-img: url("/static/img/scene-evening-phone.webp"); }
+}
+html[data-theme="dark"] .scene { margin-top: calc(var(--scene-h) * -.34); }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .scene { margin-top: calc(var(--scene-h) * -.34); } }
+/* run the footer color down behind the fixed tab bar */
+@media (max-width: 47.99rem) { .site-footer { margin-bottom: -4.5rem; padding-bottom: 7.5rem; } }
+@media print { .scene, .site-footer::before { display: none; } }
+.hero-text, .hero .say-card, .hero .finder-q, .hero .finder { position: relative; z-index: 1; }
+.hero .scene + .finder-q { margin-top: .4rem; }
+@media (max-width: 59.99rem) { .hero .scene { --scene-h: clamp(200px, 33.34vw, 340px); flex: none; } }
+.site-footer { border-top: 0; padding-top: calc(var(--foot-h) - .5rem); color: #d5dce6; }
+.site-footer a, .site-footer a:hover { color: #fbf8f0; }
+.site-footer .foot-updated, .site-footer .foot-legal, .site-footer .hfa, .site-footer .hfa p { color: #d5dce6; }
+.site-footer .hfa { border-color: rgba(255,255,255,.2); }
+.site-footer .hfa-madein span { color: #ec9a92; }

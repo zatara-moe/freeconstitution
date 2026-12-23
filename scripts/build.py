@@ -34,7 +34,7 @@ SITE_URL = "https://freeconstitution.org"
 SITE_NAME = "Free Constitution"
 TAGLINE = "Know your rights. In plain English."
 CONTACT_URL = "https://hopeforamericans.net"   # where "Found a mistake?" points
-ASSET_V = "20261019"                           # bump to bust browser caches
+ASSET_V = "20261223"                           # bump to bust browser caches
 TODAY = date.today()
 WPM = 200                                      # reading speed used for "About N min"
 
@@ -1532,6 +1532,7 @@ def render_home(amendments, articles, situations, paths, all_ins, events):
     </div>
     {say_card}
   </div>
+  <div class="scene" aria-hidden="true"></div>
   <h2 class="finder-q" id="finder-q">What's going on?</h2>
   <div class="finder" aria-labelledby="finder-q">{finder}</div>
   <p class="finder-more"><a href="/situations/">All situation cards {icon("right")}</a></p>
